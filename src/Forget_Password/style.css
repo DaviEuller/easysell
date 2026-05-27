@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Syne', sans-serif;
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.55) 100%),
+    radial-gradient(ellipse 70% 90% at 30% 50%, #5b21b6 0%, #4c1d95 20%, #3b0764 50%, transparent 75%),
+    radial-gradient(ellipse 50% 70% at 60% 30%, #6d28d9 0%, transparent 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.content {
+  width: 1000px;
+  height: 540px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+/* Gradiente roxo diagonal exato da imagem */
+.purple-glow {
+  display: none;
+}
+
+/* Overlay escuro para profundidade */
+.dark-overlay {
+  display: none;
+}
+
+/* Texto esquerda */
+.left {
+  position: relative;
+  z-index: 10;
+  padding-left: 60px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.left h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: 6px;
+  color: #8b5cf6;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.left p {
+  margin-top: 28px;
+  font-family: 'Syne', sans-serif;
+  font-size: 26px;
+  line-height: 1.35;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+/* Card */
+.login-card {
+  position: relative;
+  z-index: 10;
+  margin-right: 72px;
+  width: 320px;
+  background: #f4f4f5;
+  border-radius: 20px;
+  padding: 36px 32px;
+  box-shadow: none;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #3f3f46;
+  margin-bottom: 24px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.code-inputs {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.code-digit {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  border: 2px solid #d4d4d8;
+  background: #ffffff;
+  padding: 0;
+  outline: none;
+  font-family: 'Syne', sans-serif;
+  font-size: 24px;
+  color: #3f3f46;
+  font-weight: 600;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+
+.code-digit::placeholder {
+  color: #a1a1aa;
+}
+
+.code-digit:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+.inputs input {
+  width: 100%;
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid #d4d4d8;
+  background: #ffffff;
+  padding: 0 14px;
+  outline: none;
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  color: #3f3f46;
+  transition: border-color 0.2s;
+}
+
+.inputs input::placeholder {
+  color: #a1a1aa;
+  font-family: 'Syne', sans-serif;
+}
+
+.inputs input:focus {
+  border-color: #8b5cf6;
+}
+
+.forgot-password {
+  background: transparent;
+  border: none;
+  font-family: 'Syne', sans-serif;
+  font-size: 12px;
+  color: #8b5cf6;
+  cursor: pointer;
+  text-align: right;
+  padding: 0;
+  margin-top: -4px;
+  transition: color 0.2s;
+}
+
+.forgot-password:hover {
+  color: #6d28d9;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  gap: 12px;
+}
+
+.enter {
+  background: #6d28d9;
+  color: white;
+  border: none;
+  padding: 11px 28px;
+  border-radius: 999px;
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+  flex: 1;
+}
+
+.enter:hover {
+  background: #5b21b6;
+}
+
+.register {
+  background: #d4d4d8;
+  color: #3f3f46;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+  flex: 1;
+  white-space: nowrap;
+}
+
+.register:hover {
+  background: #a1a1aa;
+}
